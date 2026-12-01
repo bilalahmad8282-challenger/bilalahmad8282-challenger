@@ -1,5 +1,6 @@
-## Hi👋
-I am Bilal Ahmad
+## Hi👋 , I am Bilal Ahmad
+I am passionate AI engineer
+
 <!--
 **bilalahmad8282-challenger/bilalahmad8282-challenger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
